@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey, I'm Sulaiman 👋
 
-<!--
-**TonyStark-101/TonyStark-101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Developer in Progress | Tech Enthusiast | Builder
 
-Here are some ideas to get you started:
+I'm passionate about technology, software development, and exploring how things work behind the scenes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I believe the best way to learn is by building real projects, experimenting with new technologies, and solving problems along the way.
+
+### 🚀 About Me
+
+- 💻 Learning and building software projects.
+- 🌐 Exploring modern web development.
+- 🤖 Interested in AI, automation, and AI-powered applications.
+- 🛠️ Experimenting with tools that make development more efficient.
+- 📚 Constantly learning, experimenting, and improving.
+
+### 🔨 What I'm Building
+
+**SkillForge** – A project and task management application designed to help people organize their work and track their progress.
+
+### 🎯 Current Focus
+
+- Strengthening my programming fundamentals.
+- Building full-stack applications.
+- Understanding backend development, databases, and authentication.
+- Exploring AI agents and automation.
+- Writing cleaner, more maintainable code.
+
+*Learning by building. One project, one problem, and one commit at a time.*
